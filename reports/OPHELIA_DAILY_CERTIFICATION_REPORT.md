@@ -1,39 +1,39 @@
 # 🌟 OPHELIA DAILY CERTIFICATION REPORT
 
-**Generado:** 2026-11-21T14:20:27.245043+00:00 UTC
+**Generado:** 2026-11-22T14:11:28.188355+00:00 UTC
 **Estado:** ❌ NO CERTIFICADO
 
 ---
 
 ## 1. Validación de Hipótesis
 
-- AUC test: **0.5792** (≥0.55 = predictor útil)
-- Base rate test: 0.4333
-- ✅ **HIPÓTESIS VALIDADA**: El OPHELIA Score es un predictor superior al azar
+- AUC test: **0.4167** (≥0.55 = predictor útil)
+- Base rate test: 0.5714
+- ❌ **HIPÓTESIS RECHAZADA**: El OPHELIA Score no supera al azar en test
 
 ## 2. Thresholds Calibrados
 
 | Nivel | Threshold | WR Train | WR Test | TPD Train | TPD Test |
 |-------|-----------|----------|---------|-----------|----------|
-| **OPHELIA** | 0.550 | 25.00% | 0.00% | 2.00 | 2.00 |
-| **STANDARD** | 0.450 | 40.00% | 40.00% | 5.00 | 5.00 |
+| **OPHELIA** | 0.550 | 0.00% | 0.00% | 0.00 | 0.00 |
+| **STANDARD** | 0.450 | 40.00% | 100.00% | 5.00 | 2.00 |
 
 ## 3. OPHELIA RANKING — LONG
 
 | Rank | Activo | Score | Tier | Hora ARG | Tipo | Resultado |
 |------|--------|-------|------|----------|------|-----------|
-| 1 | ARB/USDT | 0.904 | OPHELIA | 03:45 | CONTINUACIÓN | ❌ |
-| 2 | WIF/USDT | 0.887 | OPHELIA | 03:40 | CONTINUACIÓN | ❌ |
-| 3 | CRV/USDT | 0.636 | OPHELIA | 18:40 | CONTINUACIÓN | ❌ |
-| 4 | DOGE/USDT | 0.603 | OPHELIA | 18:40 | CONTINUACIÓN | ❌ |
-| 5 | WIF/USDT | 0.547 | STANDARD | 18:40 | CONTINUACIÓN | ❌ |
-| 6 | AAVE/USDT | 0.535 | STANDARD | 18:40 | CONTINUACIÓN | ❌ |
-| 7 | ARB/USDT | 0.531 | STANDARD | 20:25 | CONTINUACIÓN | ❌ |
-| 8 | XRP/USDT | 0.528 | STANDARD | 19:40 | CONTINUACIÓN | ❌ |
-| 9 | NEAR/USDT | 0.524 | STANDARD | 04:40 | CONTINUACIÓN | ❌ |
-| 10 | NEAR/USDT | 0.523 | STANDARD | 19:40 | CONTINUACIÓN | ❌ |
-| 11 | ADA/USDT | 0.513 | STANDARD | 03:40 | CONTINUACIÓN | ✅ |
-| 12 | ALGO/USDT | 0.500 | STANDARD | 03:40 | CONTINUACIÓN | ✅ |
+| 1 | LDO/USDT | 0.782 | OPHELIA | 21:15 | CONTINUACIÓN | ❌ |
+| 2 | ARB/USDT | 0.739 | OPHELIA | 22:40 | CONTINUACIÓN | ✅ |
+| 3 | SUI/USDT | 0.715 | OPHELIA | 03:50 | CONTINUACIÓN | ❌ |
+| 4 | SOL/USDT | 0.673 | OPHELIA | 05:15 | CONTINUACIÓN | ✅ |
+| 5 | VET/USDT | 0.547 | STANDARD | 04:50 | CONTINUACIÓN | ❌ |
+| 6 | WIF/USDT | 0.543 | STANDARD | 22:50 | CONTINUACIÓN | ❌ |
+| 7 | SEI/USDT | 0.538 | STANDARD | 05:15 | CONTINUACIÓN | ✅ |
+| 8 | ETC/USDT | 0.523 | STANDARD | 03:00 | CONTINUACIÓN | ❌ |
+| 9 | APT/USDT | 0.506 | STANDARD | 20:25 | CONTINUACIÓN | ✅ |
+| 10 | ADA/USDT | 0.502 | STANDARD | 05:15 | CONTINUACIÓN | ✅ |
+| 11 | PEPE/USDT | 0.473 | STANDARD | 22:45 | CONTINUACIÓN | ❌ |
+| 12 | UNI/USDT | 0.455 | STANDARD | 05:15 | CONTINUACIÓN | ✅ |
 
 ## 4. OPHELIA RANKING — SHORT
 
@@ -42,29 +42,29 @@ _Sin señales SHORT en el período._
 ## 5. Leverage por Nivel
 
 - OPHELIA: máx seguro **30x**, recomendado **21x**
-- MAE p95 histórico: 0.7569%
+- MAE p95 histórico: 0.4180%
 
 ## 6. Modelo Temporal
 
 - Trades/día promedio: 6.0
-- Intervalo medio: 120.0 min
+- Intervalo medio: 66.2 min
 - Distribución: {'LONG': 12}
 
 ### Horas más frecuentes (ARG)
 
 | Hora | N trades |
 |------|----------|
-| 03:00 | 4 |
-| 04:00 | 1 |
-| 18:00 | 4 |
-| 19:00 | 2 |
+| 03:00 | 2 |
+| 05:00 | 4 |
 | 20:00 | 1 |
+| 21:00 | 1 |
+| 22:00 | 3 |
 
 ## 7. Clasificación de Movimientos
 
 | Tipo | N | WR |
 |------|---|-----|
-| CONTINUACIÓN | 12 | 16.67% |
+| CONTINUACIÓN | 12 | 50.00% |
 
 ## 8. Walk-Forward
 
@@ -74,38 +74,38 @@ _Sin señales SHORT en el período._
 
 | Métrica | Valor |
 |---------|-------|
-| mean_final | 0.9851839204525485 |
-| median_final | 0.9844979862144263 |
-| p5_final | 0.9646695619639729 |
-| p95_final | 1.0086111056133564 |
-| mean_max_dd | 0.020635579816288715 |
-| p95_max_dd | 0.03322213372530025 |
+| mean_final | 1.012197968560975 |
+| median_final | 1.0120818829919074 |
+| p5_final | 1.0013893653346606 |
+| p95_final | 1.023119493102785 |
+| mean_max_dd | 0.0024147926590846786 |
+| p95_max_dd | 0.0047530005734575135 |
 | ruin_prob | 0.0 |
 
 ## 10. Certificación
 
 ### Razones de rechazo
-- ❌ Train insuficiente: 67 < 100
-- ❌ Test insuficiente: 30 < 40
+- ❌ Train insuficiente: 46 < 100
+- ❌ Test insuficiente: 21 < 40
+- ❌ AUC test bajo: 0.417 < 0.55
 - ❌ OPHELIA WR test 0.0% < 55%
-- ❌ Degradación excesiva: 25.0%
 
 ## 11. Últimas 20 Señales (OPHELIA + STANDARD)
 
 | Fecha ARG | Activo | Tier | Score | Dir | MFE | MAE | Dur | Win |
 |-----------|--------|------|-------|-----|-----|-----|-----|-----|
-| 2026-11-21 04:40:00 | NEAR/USDT | STANDARD | 0.524 | LONG | 0.075% | -0.671% | 5m | ❌ |
-| 2026-11-21 03:45:00 | ARB/USDT | OPHELIA | 0.904 | LONG | 0.622% | -0.485% | 15m | ❌ |
-| 2026-11-21 03:40:00 | WIF/USDT | OPHELIA | 0.887 | LONG | 1.723% | -0.861% | 65m | ❌ |
-| 2026-11-21 03:40:00 | ADA/USDT | STANDARD | 0.513 | LONG | 1.440% | -0.216% | 5m | ✅ |
-| 2026-11-21 03:40:00 | ALGO/USDT | STANDARD | 0.500 | LONG | 1.635% | 0.000% | 5m | ✅ |
-| 2026-11-20 20:25:00 | ARB/USDT | STANDARD | 0.531 | LONG | 0.156% | -0.278% | 15m | ❌ |
-| 2026-11-20 19:40:00 | XRP/USDT | STANDARD | 0.528 | LONG | 0.011% | -0.590% | 5m | ❌ |
-| 2026-11-20 19:40:00 | NEAR/USDT | STANDARD | 0.523 | LONG | 0.000% | -0.417% | 5m | ❌ |
-| 2026-11-20 18:40:00 | CRV/USDT | OPHELIA | 0.636 | LONG | 0.000% | -0.393% | 5m | ❌ |
-| 2026-11-20 18:40:00 | DOGE/USDT | OPHELIA | 0.603 | LONG | 0.037% | -0.536% | 5m | ❌ |
-| 2026-11-20 18:40:00 | WIF/USDT | STANDARD | 0.547 | LONG | 0.000% | -0.576% | 5m | ❌ |
-| 2026-11-20 18:40:00 | AAVE/USDT | STANDARD | 0.535 | LONG | 0.000% | -0.573% | 5m | ❌ |
+| 2026-11-22 05:15:00 | SOL/USDT | OPHELIA | 0.673 | LONG | 0.876% | -0.101% | 5m | ✅ |
+| 2026-11-22 05:15:00 | SEI/USDT | STANDARD | 0.538 | LONG | 0.705% | 0.000% | 5m | ✅ |
+| 2026-11-22 05:15:00 | ADA/USDT | STANDARD | 0.502 | LONG | 0.769% | 0.000% | 5m | ✅ |
+| 2026-11-22 05:15:00 | UNI/USDT | STANDARD | 0.455 | LONG | 0.905% | -0.043% | 5m | ✅ |
+| 2026-11-22 04:50:00 | VET/USDT | STANDARD | 0.547 | LONG | 0.000% | -0.354% | 10m | ❌ |
+| 2026-11-22 03:50:00 | SUI/USDT | OPHELIA | 0.715 | LONG | 0.109% | -0.375% | 10m | ❌ |
+| 2026-11-22 03:00:00 | ETC/USDT | STANDARD | 0.523 | LONG | 0.000% | -0.147% | 10m | ❌ |
+| 2026-11-21 22:50:00 | WIF/USDT | STANDARD | 0.543 | LONG | 0.000% | -0.254% | 5m | ❌ |
+| 2026-11-21 22:45:00 | PEPE/USDT | STANDARD | 0.473 | LONG | 0.000% | -0.230% | 5m | ❌ |
+| 2026-11-21 22:40:00 | ARB/USDT | OPHELIA | 0.739 | LONG | 0.290% | -0.070% | 5m | ✅ |
+| 2026-11-21 21:15:00 | LDO/USDT | OPHELIA | 0.782 | LONG | 0.000% | -0.471% | 25m | ❌ |
+| 2026-11-21 20:25:00 | APT/USDT | STANDARD | 0.506 | LONG | 0.324% | -0.027% | 15m | ✅ |
 
 ---
 

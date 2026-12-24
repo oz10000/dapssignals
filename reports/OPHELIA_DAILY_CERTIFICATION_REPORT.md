@@ -1,32 +1,31 @@
 # 🌟 OPHELIA DAILY CERTIFICATION REPORT
 
-**Generado:** 2026-12-23T13:15:13.642352+00:00 UTC
-**Estado:** ✅ CERTIFICADO
+**Generado:** 2026-12-24T13:23:17.495695+00:00 UTC
+**Estado:** ❌ NO CERTIFICADO
 
 ---
 
 ## 1. Validación de Hipótesis
 
-- AUC test: **0.6926** (≥0.55 = predictor útil)
-- Base rate test: 0.2979
+- AUC test: **0.5844** (≥0.55 = predictor útil)
+- Base rate test: 0.2414
 - ✅ **HIPÓTESIS VALIDADA**: El OPHELIA Score es un predictor superior al azar
 
 ## 2. Thresholds Calibrados
 
 | Nivel | Threshold | WR Train | WR Test | TPD Train | TPD Test |
 |-------|-----------|----------|---------|-----------|----------|
-| **OPHELIA** | 0.600 | 40.00% | 100.00% | 0.16 | 1.00 |
-| **STANDARD** | 0.600 | 62.50% | 80.00% | 0.25 | 2.50 |
+| **OPHELIA** | 0.550 | 50.00% | 50.00% | 2.00 | 2.00 |
+| **STANDARD** | 0.600 | 33.33% | 50.00% | 1.50 | 2.00 |
 
 ## 3. OPHELIA RANKING — LONG
 
 | Rank | Activo | Score | Tier | Hora ARG | Tipo | Resultado |
 |------|--------|-------|------|----------|------|-----------|
-| 1 | BTC/USDT | 0.735 | OPHELIA | 18:35 | CONTINUACIÓN | ✅ |
-| 2 | NEAR/USDT | 0.717 | OPHELIA | 17:35 | CONTINUACIÓN | ❌ |
-| 3 | VET/USDT | 0.679 | OPHELIA | 21:00 | CONTINUACIÓN | ❌ |
-| 4 | VET/USDT | 0.645 | OPHELIA | 22:25 | CONTINUACIÓN | ❌ |
-| 5 | VET/USDT | 0.619 | OPHELIA | 21:25 | CONTINUACIÓN | ✅ |
+| 1 | CRV/USDT | 0.701 | OPHELIA | 04:00 | CONTINUACIÓN | ❌ |
+| 2 | VET/USDT | 0.636 | OPHELIA | 01:10 | CONTINUACIÓN | ❌ |
+| 3 | LDO/USDT | 0.616 | OPHELIA | 18:55 | CONTINUACIÓN | ✅ |
+| 4 | LDO/USDT | 0.605 | OPHELIA | 17:45 | CONTINUACIÓN | ❌ |
 
 ## 4. OPHELIA RANKING — SHORT
 
@@ -35,28 +34,28 @@ _Sin señales SHORT en el período._
 ## 5. Leverage por Nivel
 
 - OPHELIA: máx seguro **30x**, recomendado **21x**
-- MAE p95 histórico: 0.6670%
+- MAE p95 histórico: 0.3389%
 
 ## 6. Modelo Temporal
 
-- Trades/día promedio: 1.67
-- Intervalo medio: 2123.8 min
-- Distribución: {'LONG': 5}
+- Trades/día promedio: 2.0
+- Intervalo medio: 205.0 min
+- Distribución: {'LONG': 4}
 
 ### Horas más frecuentes (ARG)
 
 | Hora | N trades |
 |------|----------|
+| 01:00 | 1 |
+| 04:00 | 1 |
 | 17:00 | 1 |
 | 18:00 | 1 |
-| 21:00 | 2 |
-| 22:00 | 1 |
 
 ## 7. Clasificación de Movimientos
 
 | Tipo | N | WR |
 |------|---|-----|
-| CONTINUACIÓN | 5 | 40.00% |
+| CONTINUACIÓN | 4 | 25.00% |
 
 ## 8. Walk-Forward
 
@@ -66,27 +65,29 @@ _Sin señales SHORT en el período._
 
 | Métrica | Valor |
 |---------|-------|
-| mean_final | 1.0089138411881093 |
-| median_final | 1.008964255950355 |
-| p5_final | 0.9899792762436935 |
-| p95_final | 1.0304883642385112 |
-| mean_max_dd | 0.005148136326827687 |
-| p95_max_dd | 0.011359333033451336 |
+| mean_final | 1.0020564859362788 |
+| median_final | 1.0019910518804764 |
+| p5_final | 0.9940720141159495 |
+| p95_final | 1.0140066401344043 |
+| mean_max_dd | 0.0024675612376330886 |
+| p95_max_dd | 0.00533383718616891 |
 | ruin_prob | 0.0 |
 
 ## 10. Certificación
 
-✅ Todos los criterios aprobados
+### Razones de rechazo
+- ❌ Train insuficiente: 65 < 100
+- ❌ Test insuficiente: 29 < 40
+- ❌ OPHELIA WR test 50.0% < 55%
 
 ## 11. Últimas 20 Señales (OPHELIA + STANDARD)
 
 | Fecha ARG | Activo | Tier | Score | Dir | MFE | MAE | Dur | Win |
 |-----------|--------|------|-------|-----|-----|-----|-----|-----|
-| 2026-12-22 18:35:00 | BTC/USDT | OPHELIA | 0.735 | LONG | 1.032% | -0.105% | 15m | ✅ |
-| 2026-12-22 17:35:00 | NEAR/USDT | OPHELIA | 0.717 | LONG | 0.963% | -0.459% | 10m | ❌ |
-| 2026-12-19 22:25:00 | VET/USDT | OPHELIA | 0.645 | LONG | 0.402% | -0.719% | 5m | ❌ |
-| 2026-12-19 21:25:00 | VET/USDT | OPHELIA | 0.619 | LONG | 1.631% | 0.000% | 5m | ✅ |
-| 2026-12-16 21:00:00 | VET/USDT | OPHELIA | 0.679 | LONG | 0.000% | -0.238% | 15m | ❌ |
+| 2026-12-24 04:00:00 | CRV/USDT | OPHELIA | 0.701 | LONG | 0.000% | -0.076% | 10m | ❌ |
+| 2026-12-24 01:10:00 | VET/USDT | OPHELIA | 0.636 | LONG | 0.000% | -0.118% | 5m | ❌ |
+| 2026-12-23 18:55:00 | LDO/USDT | OPHELIA | 0.616 | LONG | 0.894% | -0.094% | 10m | ✅ |
+| 2026-12-23 17:45:00 | LDO/USDT | OPHELIA | 0.605 | LONG | 0.709% | -0.378% | 20m | ❌ |
 
 ---
 
